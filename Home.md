@@ -72,6 +72,14 @@ IMPORTANT: RESET YOUR SETTINGS IF YOU WERE USING THE PREVIOUS VERSION OR YOU WIL
 
 You can follow the development / download the newest version at: https://github.com/Aviana/LunaUnitFrames
 
+Addons you might want with this:
+
+BonusScanner:
+http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
+
+MobHealth3:
+http://www.vooshare.com/download/75b718cf1ca30c773e240e434b4e1238.html 
+
 FAQ
 
 Q: After downloading your addon doesn't show up in the game.
