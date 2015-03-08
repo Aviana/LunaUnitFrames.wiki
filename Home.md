@@ -5,28 +5,37 @@ After trying out almost every option there is for vanilla i've come to the total
 
 So here is what i have got so far:
 This castbar hides itself when there is no cast going on.
+
 ![](http://i.imgur.com/IMienYA.png)
 
 We have a simple options screen (type /luf to open it).
+
 ![](http://i.imgur.com/K4g5Xlf.png)
 
 Also pet with a healthbar that colors itself according to the mood your fluffy companion is in.
+
 ![](http://i.imgur.com/k6HMHOr.png)
 
 Party Pets that hide themselfs when they're not in visible range to prevent the private server related bug of showing incorrect information or generally bugging out.
+
 ![](http://i.imgur.com/Mta9kjm.png)
 
 XP Bar and you can reset instances via the right click menu if you are the party leader.
+
 ![](http://i.imgur.com/FZuNiBD.png)
 
 All bars are positionable in a custom order. You can make the portrait into a bar too or disable it.
+
 ![](http://i.imgur.com/vEUoXxV.png)
 
 Enemy castbars:
+
 ![](http://i.imgur.com/nrVWhyz.png)
 
 Predicts incoming heals on you, your target, party and raid (also shows other people if they have this addon):
+
 ![](http://i.imgur.com/1U9OC1w.png)
+
 You also need BonusScanner or else it won't factor in your bonus healing.
 
 
