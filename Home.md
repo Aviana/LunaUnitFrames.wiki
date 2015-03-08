@@ -70,7 +70,7 @@ So give these humpers a spin and let me know if you encounter any bugs. If you g
 
 IMPORTANT: RESET YOUR SETTINGS IF YOU WERE USING THE PREVIOUS VERSION OR YOU WILL GET ERRORS
 
-You can follow the development / download the newest version at: https://github.com/Aviana/LunaUnitFrames
+You can download the newest version at: [GitHub](https://github.com/Aviana/LunaUnitFrames/archive/master.zip)
 
 Addons you might want with this:
 
