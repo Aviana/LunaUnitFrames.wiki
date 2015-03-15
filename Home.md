@@ -40,22 +40,22 @@ You also need BonusScanner or else it won't factor in your bonus healing.
 
 
 Additional features:  
--Shows your mana while in cat / bear form.  
--Shows incoming resurrections from cast start till the accept window expires  
--Range checker for the party and raid.  
--Also the party hides itself in raids (If you want :o).  
--Target of Target & ToToT  
--Every frame is individually disable-able  
--Buffs/Debuffs are placeable on all four sides of the frame  
--Height/width & scale options for every frame  
--Energy ticker  
--Vertical or horizontal placement of party frames.  
--Hunter pets show their happines on their healthbar by color (red, yellow and green)  
--The fastest healthbars of all the raidframes out there (Actually blizzards are the same since its the same method of updating every frame but don't tell anyone)  
--Free format raidframes.  
--Raidframes show units with aggro by an indicator.  
--Raidframes have indicators for debuffs (colored by school of magic) that show all dispellable or things YOU can dispel.  
--Mouseover casting system: Use /lunamo or /lunamouseover followed by your spell of choice to make the macro behave like a normal spell button on your bar but when you are over a frame it casts on that target.  
+-_Shows your mana while in cat / bear form. _ 
+-_Shows incoming resurrections from cast start till the accept window expires  _
+-_Range checker for the party and raid._  
+-_Also the party hides itself in raids (If you want :o)._  
+-_Target of Target & ToToT_  
+-_Every frame is individually disable-able_  
+-_Buffs/Debuffs are placeable on all four sides of the frame_  
+-_Height/width & scale options for every frame_  
+-_Energy ticker_  
+-_Vertical or horizontal placement of party frames._  
+-_Hunter pets show their happines on their healthbar by color (red, yellow and green)_  
+-_The fastest healthbars of all the raidframes out there (Actually blizzards are the same since its the same method of updating every frame but don't tell anyone)_  
+-_Free format raidframes._  
+-_Raidframes show units with aggro by an indicator._  
+-_Raidframes have indicators for debuffs (colored by school of magic) that show all dispellable or things YOU can dispel._  
+-_Mouseover casting system:_ Use /lunamo or /lunamouseover followed by your spell of choice to make the macro behave like a normal spell button on your bar but when you are over a frame it casts on that target.  
 Example:  
 >/script if nil then CastSpellByName("Greater Heal(Rang 1)") end  
 >/lunamo Greater Heal(Rang 1)  
