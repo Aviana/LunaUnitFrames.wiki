@@ -59,6 +59,7 @@ Additional features:
 Example:  
 >/script if nil then CastSpellByName("Greater Heal(Rang 1)") end  
 >/lunamo Greater Heal(Rang 1)  
+
 The first line in this macro doesn't do anything but bar addons that color your bar depending on if you have the mana for the spell will pick it up even though its a macro.
 
 
