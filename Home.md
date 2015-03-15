@@ -1,7 +1,7 @@
 LUNA UNIT FRAMES
 
 Hello you might not know me :o but i would like a moment of your time to check out this new project i'm working on.
-After trying out almost every option there is for vanilla i've come to the totally sane conclusion that i would write my own unitframes.
+After trying out almost every option there is for vanilla i've come to the totally _sane_ conclusion that i would write my own unitframes.
 
 So here is what i have got so far:
 This castbar hides itself when there is no cast going on.
@@ -39,7 +39,7 @@ Predicts incoming heals on you, your target, party and raid (also shows other pe
 You also need BonusScanner or else it won't factor in your bonus healing.
 
 
-Additional features:
+Additional features:  
 -Shows your mana while in cat / bear form.  
 -Shows incoming resurrections from cast start till the accept window expires  
 -Range checker for the party and raid.  
@@ -82,23 +82,23 @@ http://www.vooshare.com/download/75b718cf1ca30c773e240e434b4e1238.html
 
 FAQ
 
-Q: After downloading your addon doesn't show up in the game.
-A: Please remove the "-master" from the folder name.
+**Q:** After downloading your addon doesn't show up in the game.  
+**A:** Please remove the "-master" from the folder name.
 
-Q: How do i open the configuration?
-A: Try /luf  /luna or /lunaunitframes
+**Q:** How do i open the configuration?  
+**A:** Try /luf  /luna or /lunaunitframes
 
-Q: Did that warlock just cast corruption? That mage is casting fireball while running! etc...
-A: Those are limitations by the vanilla interface or design decisions by me.
+**Q:** Did that warlock just cast corruption? That mage is casting fireball while running! etc...  
+**A:** Those are limitations by the vanilla interface or design decisions by me.
 
-Q: Can you add feature x?
-A: Sure... when i feel like it :o  You can always ask tho.
+**Q:** Can you add feature x?  
+**A:** Sure... when i feel like it :o  You can always ask tho.
 
-Q: Why isn't this finished yet?
-A: Its just a fun project for me so unless someone pays me real money to work on it i will go at it with my own pace.
+**Q:** Why isn't this finished yet?  
+**A:** Its just a fun project for me so unless someone pays me real money to work on it i will go at it with my own pace.
 
-Q: Are you autistic?
-A: *tips fedora*
+**Q:** Are you autistic?  
+**A:** *tips fedora*
 
-Q: Can i have your babies, bury you in gold etc?
-A: I'm glad you like my work. :o
+**Q:** Can i have your babies, bury you in gold etc?  
+**A:** I'm glad you like my work. :o
