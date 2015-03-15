@@ -1,4 +1,4 @@
-LUNA UNIT FRAMES
+# **LUNA UNIT FRAMES**
 
 Hello you might not know me :o but i would like a moment of your time to check out this new project i'm working on.
 After trying out almost every option there is for vanilla i've come to the totally _sane_ conclusion that i would write my own unitframes.
@@ -8,7 +8,7 @@ This castbar hides itself when there is no cast going on.
 
 ![](http://i.imgur.com/IMienYA.png)
 
-We have a simple options screen (type /luf to open it).
+We have a simple options screen (type **/luf** to open it).
 
 ![](http://i.imgur.com/K4g5Xlf.png)
 
@@ -74,10 +74,10 @@ You can download the newest version at: [GitHub](https://github.com/Aviana/LunaU
 
 Addons you might want with this:
 
-BonusScanner (needed for accurate healing predictions):
+**BonusScanner** (needed for accurate healing predictions):  
 http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
 
-MobHealth3 (if your Server doesn't show actual health):
+**MobHealth3** (if your Server doesn't show actual health):  
 http://www.vooshare.com/download/75b718cf1ca30c773e240e434b4e1238.html 
 
 FAQ
