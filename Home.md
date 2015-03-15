@@ -72,15 +72,15 @@ IMPORTANT: RESET YOUR SETTINGS IF YOU WERE USING THE PREVIOUS VERSION OR YOU WIL
 
 You can download the newest version at: [GitHub](https://github.com/Aviana/LunaUnitFrames/archive/master.zip)
 
-Addons you might want with this:
+**Addons you might want with this:**
 
-**BonusScanner** (needed for accurate healing predictions):  
+_BonusScanner_ (needed for accurate healing predictions):  
 http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
 
-**MobHealth3** (if your Server doesn't show actual health):  
+_MobHealth3_ (if your Server doesn't show actual health):  
 http://www.vooshare.com/download/75b718cf1ca30c773e240e434b4e1238.html 
 
-FAQ
+**FAQ**
 
 **Q:** After downloading your addon doesn't show up in the game.  
 **A:** Please remove the "-master" from the folder name.
