@@ -40,6 +40,7 @@ You also need BonusScanner or else it won't factor in your bonus healing.
 
 
 Additional features:  
+-_Totem timers. _ 
 -_Shows your mana while in cat / bear form. _ 
 -_Shows incoming resurrections from cast start till the accept window expires  _
 -_Range checker for the party and raid._  
