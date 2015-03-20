@@ -63,7 +63,11 @@ Example:
 
 The first line in this macro doesn't do anything but bar addons that color your bar depending on if you have the mana for the spell will pick it up even though its a macro.
 
+-_Mousover scripting support (for the advanced users)_  
+Example:  
+>/lunamo SmartHeal:Cast('Flash Heal')  
 
+For the time the code is executed you have the correct target so whatever code you are executing just needs to interact with the unit "target".
 
 
 So give these humpers a spin and let me know if you encounter any bugs. If you get LUA errors please post something like a report from ImprovedErrorFrame and what you were doing.
