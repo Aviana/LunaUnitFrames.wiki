@@ -40,6 +40,7 @@ You also need BonusScanner or else it won't factor in your bonus healing.
 
 
 Additional features:  
+-_Click casting interface (no 3rd party addon required)_  
 -_Buff timers. (for your own)_  
 -_Totem timers._  
 -_Shows your mana while in cat / bear form._  
