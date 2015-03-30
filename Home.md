@@ -85,7 +85,7 @@ _BonusScanner_ (needed for accurate healing predictions):
 http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
 
 _MobHealth3_ (if your Server doesn't show actual health):  
-http://www.vooshare.com/download/75b718cf1ca30c773e240e434b4e1238.html 
+http://www.curseforge.com/media/files/72/65/mobhealth3-mobhealth3-3-2.zip  
 
 **FAQ**
 
