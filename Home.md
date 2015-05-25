@@ -111,6 +111,10 @@ List of Tags:
 ["group"] = Current subgroup of the raid  
 ["class"] = Class of the unit  
 ["smartclass"] = Returns Class for players and Creaturetype for NPCs  
+[smart:healmishp] = Returns missing hp with healing factored in. Shows status when needed ("Dead", "Offline", "Ghost")  
+[smartrace] = Shows race when if player, creaturetype when npc  
+[civilian] = Returns (c) when civilian  
+[healerhealth] = Returns the same as "smart:healmishp" on friendly units and hp/maxhp on enemies  
 
 Colortags:  
 You can color your text with these tags. When using a colortag all the text behind it will be colored in that color.  
@@ -118,6 +122,8 @@ You can color your text with these tags. When using a colortag all the text behi
 ["levelcolor"] = Colors based on your level vs the level of the unit. (grey,green,yellow and red)  
 ["color:aggro"] = Red if the unit is targeted by an enemy  
 ["classcolor"] = Classcolor of the unit  
+[pvpcolor] = White for unflagged units, green for flagged friendlies and red for flagged enemies  
+[reactcolor] = Red for enemies, yellow for neutrals, and green for friendlies  
 
 So give these humpers a spin and let me know if you encounter any bugs. If you get LUA errors please post something like a report from ImprovedErrorFrame and what you were doing.
 
