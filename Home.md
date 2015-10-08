@@ -140,25 +140,30 @@ http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
 _MobHealth3_ (if your Server doesn't show actual health):  
 http://www.curseforge.com/media/files/72/65/mobhealth3-mobhealth3-3-2.zip  
 
+
+
 **FAQ**
 
 **Q:** After downloading your addon doesn't show up in the game.  
 **A:** Please remove the "-master" from the folder name.
 
+**Q:** How do i turn off portraits??
+**A:** Turn portrait to bar -> Choose portrait from the second dropdown -> move the slider below that dropdown all the way to the left.
+
+**Q:** Why can't i see health values for enemys?
+**A:** As stated above you have to install MobHealth3
+
 **Q:** How do i open the configuration?  
 **A:** Try /luf  /luna or /lunaunitframes
 
-**Q:** Did that warlock just cast corruption? That mage is casting fireball while running! etc...  
-**A:** Those are limitations by the vanilla interface or design decisions by me.
+**Q:** How do i move stuff?
+**A:** There is an unlock button in the configuration. Raidframes are moved by dragging their text (GRP1 etc).
+
+**Q:** That mage is casting fireball while running! My counterspell doesn't interrupt the castbar! etc...  
+**A:** Those are limitations by the vanilla interface.
 
 **Q:** Can you add feature x?  
 **A:** Sure... when i feel like it :o  You can always ask tho.
 
 **Q:** Why isn't this finished yet?  
 **A:** Its just a fun project for me so unless someone pays me real money to work on it i will go at it with my own pace.
-
-**Q:** Are you autistic?  
-**A:** *tips fedora*
-
-**Q:** Can i have your babies, bury you in gold etc?  
-**A:** I'm glad you like my work. :o
