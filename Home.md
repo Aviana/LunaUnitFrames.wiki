@@ -135,11 +135,10 @@ You can download the newest version at: [GitHub](https://github.com/Aviana/LunaU
 **Addons you might want with this:**
 
 _BonusScanner_ (needed for accurate healing predictions):  
-http://www.curseforge.com/media/files/66/890/bonusscanner-1-2.zip
+https://wow.curseforge.com/projects/project-1352/files/66890/download
 
 _MobHealth3_ (if your Server doesn't show actual health):  
-http://www.curseforge.com/media/files/72/65/mobhealth3-mobhealth3-3-2.zip  
-
+https://wow.curseforge.com/projects/project-2615/files/72065/download
 
 
 **FAQ**
