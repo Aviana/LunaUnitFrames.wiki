@@ -60,8 +60,8 @@ Additional features:
 -_Raidframes have indicators for debuffs (colored by school of magic) that show all dispellable or things YOU can dispel._  
 -_Mouseover casting system:_ Use /lunamo or /lunamouseover followed by your spell of choice to make the macro behave like a normal spell button on your bar but when you are over a frame it casts on that target.  
 Example:  
->/script if nil then CastSpellByName("Greater Heal(Rang 1)") end  
->/lunamo Greater Heal(Rang 1)  
+>/script if nil then CastSpellByName("Greater Heal(Rank 1)") end  
+>/lunamo Greater Heal(Rank 1)  
 
 The first line in this macro doesn't do anything but bar addons that color your bar depending on if you have the mana for the spell will pick it up even though its a macro.
 
