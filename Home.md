@@ -1,6 +1,6 @@
 Modern Unit-Frames with most of the stuff from retail (range check, healing prediction, enemy castbars, integrated mouseover casting, ...)
 
-[img]https://i.imgur.com/fWkMI9v.png[/img]
+![](https://i.imgur.com/fWkMI9v.png)
 
 Supported 3rd party addons:
 - Clique
@@ -25,7 +25,7 @@ Q: Clique doesn't seem to work.
 A: Use the plugin from the release version. It needs to go into your clique plugins folder.
 
 Q: Can i have aura timers on anything other than player?
-A: Use this: https://github.com/Voidmenull/DebuffTimers
+A: Use this: [DebuffTimers](https://github.com/Voidmenull/DebuffTimers)
 
 Q: Why is there no 40y range check?
 A: There are certain limitations to the range check in vanilla. I can't change that. It should however work outside and in BGs. In instances it will work as long as you have a healing spell on your cursor (blue cursor when you turn of autoself cast) or every time you use the /lunamo mousover command.
@@ -37,7 +37,7 @@ Q: I am getting tons of LUA errors!
 A: If you get LUA errors please post something like a report from ImprovedErrorFrame and what you were doing at the time. Or anything else that might help to describe the issue.
 
 Q: Can you add feature x?
-A: Sure... when i feel like it. You can always ask tho. Also check the [url=https://github.com/Aviana/LunaUnitFrames/issues]list[/url] first if its already added.
+A: Sure... when i feel like it. You can always ask tho. Also check the [list](https://github.com/Aviana/LunaUnitFrames/issues) first if its already added.
 
 Q: Why isn't this finished yet?
 A: Its an ongoing project but its ready to use!
@@ -46,5 +46,5 @@ Q: I want to donate!
 A: Don't.
 
 
-Get the newest release [url=https://github.com/Aviana/LunaUnitFrames/releases]HERE[/url].
-Get the current work in progress [url=https://github.com/Aviana/LunaUnitFrames/archive/master.zip]HERE[/url]. (Might contain horrible bugs)
+Get the newest release [HERE](https://github.com/Aviana/LunaUnitFrames/releases).
+Get the current work in progress [HERE](https://github.com/Aviana/LunaUnitFrames/archive/master.zip). (Might contain horrible bugs)
