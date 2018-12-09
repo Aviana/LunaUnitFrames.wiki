@@ -43,7 +43,9 @@ Q: Why isn't this finished yet?
 A: Its an ongoing project but its ready to use!
 
 Q: I want to donate!
-A: Don't.
+A: paypal.me/LunaUnitFrames
+
+Donations are non-refundable / don't entitle you to anything
 
 
 Get the newest release [HERE](https://github.com/Aviana/LunaUnitFrames/releases).
